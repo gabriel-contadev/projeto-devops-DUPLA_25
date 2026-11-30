@@ -7,9 +7,9 @@ Imagem: ghcr.io/gabriel-contadev/projeto-devops-dupla_25
 Descreva, em cinco linhas, o caminho do push até o contêiner rodando.
 
 ## Linha do tempo
-- v1: o que foi publicado
-- v2: o que mudou e o que quebrou
-- v3: como foi corrigido
+- v1 em 7395ced
+- v2 em 6185b6b, com a porta 5026 e o "Connection reset"
+- v3 em f359ae3, com o revert;
 
 ## O que os testes não pegaram
 O que faltou verificar e como você verificaria.
